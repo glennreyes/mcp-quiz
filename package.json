@@ -30,6 +30,7 @@
     "start": "cross-env NODE_ENV=development npm run build && npm run serve",
     "start:stdio": "cross-env NODE_ENV=development npm run build 1>&2 && npm run serve:stdio",
     "dev": "cross-env NODE_ENV=development concurrently \"npm run watch\" \"npm run serve\"",
+    "test": "bun test",
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
